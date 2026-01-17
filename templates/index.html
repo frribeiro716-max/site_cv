@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Currículo de Francisco Ribeiro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="top-buttons">
+    <button class="btn" onclick="mudarTom('claro')">Mar Claro</button>
+    <button class="btn" onclick="mudarTom('medio')">Mar Médio</button>
+    <button class="btn" onclick="mudarTom('escuro')">Mar Escuro</button>
+</div>
+<div class="cv-container">
+
+    <!-- FOTO + NOME + RESUMO -->
+    <section class="header-section">
+        <div class="hero-photo">
+            <img src="{{ url_for('static', filename='foto_cv.jpg') }}" alt="Foto de Francisco Ribeiro">
+        </div>
+
+        <div class="header-text">
+            <h1>Francisco Ribeiro</h1>
+            <h2> A frequentar um curso de programação no IEFP</h2>
+
+            <p>
+                Estou a tirar um curso de programação com o objetivo de ingressar numa
+                área que realmente me entusiasma. Tenho interesse em trabalhar como 
+                desenvolvedor, com foco em linguagens como Python, C, C++, COBOL e C#,
+                além de competências em tratamento e gestão de dados com SQL.
+                procuro consolidar conhecimentos sólidos que me permitam criar soluçõe
+                eficientes, resolver problemas complexos e evoluir continuamente dentro
+                do mundo da tecnologia.
+            </p>
+
+            <p class="contactos">
+                frribeiro1@hotmail.com• +351 932324537 • Seixal, Portugal
+            </p>
+
+            <a class="btn" href="{{ url_for('curriculo_pdf') }}" target="_blank">Ver / Download PDF</a>
+        </div>
+    </section>
+
+    <!-- COMPETÊNCIAS -->
+    <section class="competencias">
+        <h3>Competências</h3>
+        <ul>
+            <li>Gestão de equipas e operações</li>
+            <li>Python,C / SQL / COBOL</li>
+            <li>Modelação e implementação de bases de dados (MySQL)</li>
+            <li>Melhoria contínua e resolução de problemas</li>
+            <li>Liderança em ambientes de alta pressão</li>
+        </ul>
+    </section>
+
+    <!-- EXPERIÊNCIA PROFISSIONAL -->
+    <section class="experiencia">
+        <h3>Experiência Profissional</h3>
+
+        <div class="job">
+            <h4>Gestor / Responsável de Operações – SONAE</h4>
+            <span class="data">2003 – 2024</span>
+            <p>
+                Liderança de equipas operacionais, otimização de processos, gestão de indicadores,
+                implementação de melhorias contínuas e coordenação de operações de grande escala.
+            </p>
+        </div>
+
+        <!-- Se quiseres, posso adicionar mais experiências -->
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section class="formacao">
+        <h3>Formação</h3>
+        <ul>
+            <li>Certificação HACCP</li>
+            <li>Formações contínuas em liderança, segurança e gestão operacional</li>
+            <li>Autodidata em C, SQL, COBOL e modelação de bases de dados</li>
+        </ul>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="projetos">
+        <h3>Projetos Técnicos</h3>
+        <ul>
+            <li>Desenvolvimento de aplicações em C</li>
+            <li>Modelação e implementação de bases de dados MySQL</li>
+            <li>Programas COBOL para gestão e agregação de dados</li>
+            <li>Automatização de processos operacionais</li>
+        </ul>
+    </section>
+
+</div>
+<script>
+function mudarTom(tom) {
+    const body = document.body;
+
+    if (tom === 'claro') {
+        body.style.background = '#4fa3ff';
+    }
+    if (tom === 'medio') {
+        body.style.background = '#1f6fb2';
+    }
+    if (tom === 'escuro') {
+        body.style.background = '#0a2d4a';
+    }
+}
+</script>
+</body>
+<body>
+    <div class="top-buttons">...</div>
+    <div class="cv-container">
+</html>
